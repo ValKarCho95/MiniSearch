@@ -5,7 +5,7 @@ Searches for a word or phrase in all the text files in the given folder
 ## Features 
 -Automatically recognises a .txt file in the folder
 -Case insensitive 
--Supports whole word and exact-phrase searches within a lin
+-Supports whole word and exact-phrase searches within a line
 -displays the file name where it is found and in which line it is found 
 -gives a summary of how many times the target has appeared in each file it has appeared 
 -supports repeated search in the same folder without restarting 
@@ -34,8 +34,7 @@ MiniSearch scans each text file line by line for every query
 It compares characters and checks the boundaries around a match
 
 Matching filenames and occurrence counts are stored in a linked
-list for the summary. Dynamically allocated nodes are deleted
-after each query.
+list for the summary.
 
 ## Limitations
 
